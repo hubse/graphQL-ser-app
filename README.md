@@ -10,9 +10,6 @@ Node.js GraphQL server implemented with **Express** and the **graphql** package.
 - Current data source: **mock/in-memory data** (see `src/db/mockDb.js` + `src/services/userService.js`)
 - IBM DB connection helper exists in `src/db/Db.js`, but it is **not currently wired up** to the active `UserService`.
 
-## Prerequisites
-- Node.js **>= 18**
-
 ## Install & Run
 ```bash
 npm install
